@@ -1,0 +1,3 @@
+'Sharp.widen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.excited' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
