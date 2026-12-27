@@ -1,4 +1,11 @@
-# The one-box transfer for the Yang-Mills mass gap
+![Yang–Mills — One Box](brand/banner.png)
+
+# One-box transfer for the Yang–Mills mass gap
+
+**Conditional reduction · Open for review**  
+The argument transfers a bound from one box to larger boxes. Establishing the starting bound remains open.
+
+[Read the paper](ONE-BOX.md) · [Review the argument](REVIEW-PACKET.md) · [Explore the threshold](THRESHOLD.md) · [Inspect the Lean code](OneBox.lean)
 
 ## What this is
 
@@ -58,3 +65,7 @@
 - OneBox.lean, Inputs.lean, Sharp.lean: the Lean files.
 - inputs-lean.log, sharp-lean.log: the Lean check logs.
   The checked theorems use only the standard axioms.
+
+---
+
+[Project artwork](brand/README.md)
