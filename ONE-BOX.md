@@ -1,3 +1,7 @@
+> **Superseded by [Nshipyard’s one-box preprint v1](https://github.com/Nshipyard/preprint/tree/main/preprints/one-box), 28 December 2026.** [Read the revised PDF](https://github.com/Nshipyard/preprint/blob/main/preprints/one-box/paper.pdf) or [review the changes](https://github.com/Nshipyard/preprint/blob/main/preprints/one-box/REVIEW.md). The revision replaces the numerical monotonicity check with exact bounds and limits the theorem to periodic spatial doublings. The continuum starting condition remains open.
+>
+> This repository preserves the earlier draft. Please direct corrections to [Nshipyard/preprint](https://github.com/Nshipyard/preprint/issues).
+
 # A one-box criterion for the mass gap that survives the continuum limit
 
 22 Dec 2026. Private. Checked by one AI referee (verdict: proof correct, wording repairs, all applied below); no human review. Not a registered probe; it changes no count.
